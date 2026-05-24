@@ -1,0 +1,11 @@
+S.N.,RL_kohm,Vo_V,Notes
+1,0.00,0.00,Series_Rs=1kohm_Input_Vi=10V
+2,0.50,3.50,Series_Rs=1kohm_Input_Vi=10V
+3,1.00,5.00,Series_Rs=1kohm_Input_Vi=10V
+4,1.50,6.00,Series_Rs=1kohm_Input_Vi=10V
+5,2.00,6.70,Series_Rs=1kohm_Input_Vi=10V
+6,2.50,7.10,Zener_regulation_active
+7,3.00,7.40,Zener_regulation_active
+8,3.50,7.40,Zener_regulation_active
+9,4.00,7.40,Zener_regulation_active
+10,4.50,7.40,Zener_regulation_active

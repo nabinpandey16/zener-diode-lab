@@ -1,0 +1,14 @@
+S.N.,Vi_V,Vo_V,Notes
+1,0,0.00,Series_Rs=1kohm_Load_RL=3kohm
+2,1,0.30,Series_Rs=1kohm_Load_RL=3kohm
+3,2,1.30,Series_Rs=1kohm_Load_RL=3kohm
+4,3,2.80,Series_Rs=1kohm_Load_RL=3kohm
+5,4,3.60,Series_Rs=1kohm_Load_RL=3kohm
+6,5,4.50,Series_Rs=1kohm_Load_RL=3kohm
+7,6,5.40,Series_Rs=1kohm_Load_RL=3kohm
+8,7,6.20,Series_Rs=1kohm_Load_RL=3kohm
+9,8,6.70,Series_Rs=1kohm_Load_RL=3kohm
+10,9,7.10,Zener_breakdown_begins
+11,10,7.10,Zener_regulation_active
+12,11,7.10,Zener_regulation_active
+13,12,7.10,Zener_regulation_active
